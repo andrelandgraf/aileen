@@ -1,6 +1,8 @@
 # Aileen - AI Code Generation Platform
 
-Full stack application codegen platform.
+> [!WARNING]
+> This 2025 example is outdated, and the hosted demo has been retired.
+> Its replacement is the [Neon Agent Platform Demo](https://github.com/neon-solutions/agent-platform-demo). [Try the live demo](https://official-agent-platform-demo.vercel.app/).
 
 ## About
 
